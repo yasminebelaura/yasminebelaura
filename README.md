@@ -1,12 +1,5 @@
--------------------------------------
-|                                   |
-|  Therese LESSEBI                |
-|  Electronics Engineer             |
-|  PCB Design • Embedded Systems    |
-|                                   |
--------------------------------------
 
-# 👋 Hello, I'm Therese LESSEBU
+# 👋 Hello, I'm Therese LESSEBI
 
 ## Electronics Engineer | Embedded Systems & Hardware Design
 
