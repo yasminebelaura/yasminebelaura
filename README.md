@@ -92,7 +92,7 @@ Exploring the combination of electronics and creativity through:
 [https://www.linkedin.com/in/thérèse-belaura-lessebi-2789601a5?utm_source=share_via&utm_content=profile&utm_medium=member_ios)]
 
 📂 GitHub:
-[github.com/thereselessebi]
+[github.com/yasminebelaura]
 
 ---
 
